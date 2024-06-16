@@ -67,6 +67,11 @@ const muFunc: object = () => {
 ```ts
 // 文字列または数値の要素で構成される配列 1-2.リスト13
 const dataList: (string | number)[] = ["田中", "鈴木", 24];
+
+// 配列でタプル型を実現 1-2.リスト14
+const datalist2: [string, string, number] = ["田中", "鈴木", 24];
+// const datalist3: [string, string, number] = ["田中", "鈴木", "24"]; // コンパイルエラー
+
 ```
 
 
